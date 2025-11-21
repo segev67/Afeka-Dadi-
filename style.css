@@ -1,26 +1,40 @@
-/* General page styling */
+/* ---------- General page styling ---------- */
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4ff;
+    background: #e6ecff;           /* light blue page background */
     margin: 0;
-    padding: 20px;
+    padding: 20px 0;
 }
 
-/* Main titles */
+/* Wrapper for the main content table to make it look clean and centered */
+.main-table {
+    width: 80%;
+    margin: 20px auto;             /* centers the table horizontally */
+    border-collapse: collapse;
+    background: #ffffff;           /* white background inside the table */
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);  /* soft shadow around the table */
+}
+
+/* Page titles */
 h1 {
     text-align: center;
-    color: #333366;
+    color: #1f2b6c;
     margin-top: 0;
 }
 
-/* Subtitles */
 h2, h3 {
-    color: #444477;
+    color: #32408f;
 }
 
-/* Links styling */
+/* Paragraph styling */
+p {
+    font-size: 14px;
+    color: #333333;
+}
+
+/* Links */
 a {
-    color: #3333aa;
+    color: #1f4ba8;
     text-decoration: none;
     font-weight: bold;
 }
@@ -29,33 +43,43 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Main layout tables */
+/* Tables – both main layout table and info tables */
 table {
     border-collapse: collapse;
-    background: white;
 }
 
-table td, table th {
-    border: 1px solid #9999cc;
+table td,
+table th {
+    border: 1px solid #b3b3e6;
     padding: 10px;
 }
 
-/* List styling */
+/* Header cells in inner info tables */
+table th {
+    background-color: #e0e4ff;
+    text-align: left;
+}
+
+/* Lists */
 ul {
     line-height: 1.8;
+    padding-left: 20px;
 }
 
-/* Center the bottom description */
-p {
-    font-size: 14px;
-}
-
-/* Home page menu box */
+/* Extra spacing between menu items on the home page */
 ul li {
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
-/* Images */
+/* Images styling */
 img {
-    border-radius: 5px;
+    border-radius: 6px;            /* slightly rounded corners for images */
+}
+
+/* Footer text at the bottom of each page */
+.footer-text {
+    text-align: center;
+    font-size: 13px;
+    color: #555555;
+    margin-top: 15px;
 }
